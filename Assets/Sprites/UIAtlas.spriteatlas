@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  serializedVersion: 3
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UIAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 0
+      maxTextureSize: 0
+      textureCompression: 0
+      filterMode: 0
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 0
+    platformSettings: []
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: a902df18139634feb988eed8165c93ae, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 788bb370272a84d908269b2c71d9a1c1: 21300000
+    - a5d6a470b01ab4048b2948cac9debd02: 21300000
+    - 1a8a2ea384f0c40bba699bd130483874: 21300000
+    - 6f3af36840f854fa2bd4ea4b6e188fd3: 21300000
+    - 02e30559ec2604137b1016885ce2e0e7: 21300000
+    - 2b3391ca2adae4ebc84779c6b2ef6597: 21300000
+    - 3cc1efeb753af4120be8f122a1f990c6: 21300000
+    - 1eb7541c662b54dfca1d3ad35fc85df6: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_RenderDataMap: {}
+  m_Tag: UIAtlas
+  m_IsVariant: 0
+  m_Guid: 3d82b6d1574c34d2cb77e455170c067b

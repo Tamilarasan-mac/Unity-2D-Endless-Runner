@@ -1,0 +1,48 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Asset meta data is kept (needed for stable references), but these should not be
+# committed: crash reports, generated IDE projects, local coverage/test output.
+sysinfo.txt
+*.stackdump
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.vs/
+.vscode/
+.idea/
+.consulo/
+*.swp
+*~
+.DS_Store
+
+# Build outputs
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Test results
+/TestResults/
+*.testresults.xml

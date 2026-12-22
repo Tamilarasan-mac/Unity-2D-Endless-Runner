@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="EndlessRunner.Runtime.csproj" />
+  <Project Path="EndlessRunner.Editor.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="EndlessRunner.Tests.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+</Solution>
