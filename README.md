@@ -10,6 +10,24 @@ wired `MainScene`, an Editor setup/validation tool and a Play Mode test suite.
 
 ---
 
+## Screenshots
+
+| Main Menu | Gameplay |
+|:---:|:---:|
+| <img src="docs/Screenshots/Main-Menu.png" width="480" alt="Main menu"> | <img src="docs/Screenshots/Running.png" width="480" alt="Gameplay"> |
+
+<p align="center">
+  <img src="docs/Screenshots/Game-Over.png" width="640" alt="Game over screen">
+</p>
+
+<p align="center">
+  <img src="docs/Screenshots/Endless-Runner-Gameplay.gif" width="720" alt="Gameplay preview">
+  <br>
+  <em>Gameplay preview</em>
+</p>
+
+---
+
 ## Quick start
 
 1. Open the project folder in **Unity 6 (6000.7.1f1)** through Unity Hub.
